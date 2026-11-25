@@ -1,0 +1,10 @@
+[1mdiff --git a/pages/api/v1/status/index.js b/pages/api/v1/status/index.js[m
+[1mindex ecb7043..63ff0be 100644[m
+[1m--- a/pages/api/v1/status/index.js[m
+[1m+++ b/pages/api/v1/status/index.js[m
+[36m@@ -1,4 +1,4 @@[m
+[31m-import database from "../../../../infra/database.js";[m
+[32m+[m[32mimport database from "infra/database.js";[m
+ [m
+ async function status(request, response) {[m
+   const result = await database.query("SELECT 1+1 as sum;");[m
